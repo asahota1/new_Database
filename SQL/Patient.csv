@@ -1,0 +1,11 @@
+PATIENT_ID,NAME,DATE_OF_BIRTH,ADDRESS,PHONE,SEVERITY_LEVEL,REASON_FOR_VISIT,DOCTOR_ID,NURSE_ID,RECEPTIONIST_ID,ROOM_NUMBER,INSURANCE_ID
+1,John Doe,1985-03-15,123 Maple St Dallas TX,555-401-5001,Moderate,Chest Pain,1,1,1,101,1
+2,Jane Roe,1990-07-22,456 Oak Ave Austin TX,555-401-5002,Low,Routine Checkup,2,2,2,103,2
+3,Michael Lee,2010-11-05,789 Pine Rd Houston TX,555-401-5003,High,Seizure,2,2,3,102,3
+4,Sandra Kim,1978-01-30,321 Elm St San Antonio TX,555-401-5004,Low,Skin Rash,5,3,4,103,4
+5,Carlos Rivera,2000-09-18,654 Cedar Blvd El Paso TX,555-401-5005,Moderate,Fracture,4,4,5,101,5
+6,Amy Turner,1965-12-01,987 Birch Lane Fort Worth TX,555-401-5006,High,Heart Failure,1,1,1,102,1
+7,Brian Scott,1999-04-14,111 Spruce Way Plano TX,555-401-5007,Low,Flu,3,5,2,104,2
+8,Helen Young,2005-06-28,222 Willow Dr Garland TX,555-401-5008,Moderate,Appendicitis,3,3,3,101,3
+9,Robert Hill,1950-08-09,333 Poplar Ct Frisco TX,555-401-5009,High,Stroke,2,1,4,102,4
+10,Olivia King,1988-02-17,444 Ash Blvd McKinney TX,555-401-5010,Low,Back Pain,4,4,5,103,5

@@ -1,0 +1,6 @@
+Room_Number,Room_Type,Capacity,Availability_Status
+101,General Ward,4,true
+102,ICU,1,false
+103,Private Room,1,true
+104,Pediatric Ward,3,true
+105,Emergency Room,2,false

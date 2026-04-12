@@ -1,0 +1,6 @@
+Insurance_ID,Provider_Name,Policy_Number,Coverage_Type
+1,BlueCross BlueShield,POL-001,Full Coverage
+2,Aetna,POL-002,Partial Coverage
+3,UnitedHealth,POL-003,Emergency Only
+4,Cigna,POL-004,Full Coverage
+5,Humana,POL-005,Partial Coverage
