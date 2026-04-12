@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Lookup</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Room Lookup</h2>
+    <p>Search for rooms by number or availability.</p>
+
+    <form action="#" method="get">
+        <label for="room_number">Room Number:</label><br>
+        <input type="number" id="room_number" name="room_number"><br><br>
+
+        <label for="availability_status">Availability Status:</label><br>
+        <select id="availability_status" name="availability_status">
+            <option value="">Any</option>
+            <option value="1">Available</option>
+            <option value="0">Unavailable</option>
+        </select><br><br>
+
+        <button type="submit">Search Room</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <h3>Results Placeholder</h3>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Room Number</th>
+            <th>Room Type</th>
+            <th>Capacity</th>
+            <th>Availability Status</th>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>Emergency</td>
+            <td>2</td>
+            <td>Available</td>
+        </tr>
+    </table>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

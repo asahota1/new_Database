@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Patient</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Update Patient Information</h2>
+    <p>Use this form to modify an existing patient record.</p>
+
+    <form action="#" method="post">
+        <label for="patient_id">Patient ID to Update:</label><br>
+        <input type="number" id="patient_id" name="patient_id" required><br><br>
+
+        <label for="address">New Address:</label><br>
+        <input type="text" id="address" name="address"><br><br>
+
+        <label for="phone">New Phone:</label><br>
+        <input type="text" id="phone" name="phone"><br><br>
+
+        <label for="severity">New Severity:</label><br>
+        <select id="severity" name="severity">
+            <option value="">Select Severity</option>
+            <option value="Low">Low</option>
+            <option value="Moderate">Moderate</option>
+            <option value="High">High</option>
+            <option value="Critical">Critical</option>
+        </select><br><br>
+
+        <label for="reason_for_visit">Updated Reason for Visit:</label><br>
+        <textarea id="reason_for_visit" name="reason_for_visit" rows="4" cols="40"></textarea><br><br>
+
+        <label for="doctor_id">New Doctor ID:</label><br>
+        <input type="number" id="doctor_id" name="doctor_id"><br><br>
+
+        <label for="nurse_id">New Nurse ID:</label><br>
+        <input type="number" id="nurse_id" name="nurse_id"><br><br>
+
+        <label for="room_number">New Room Number:</label><br>
+        <input type="number" id="room_number" name="room_number"><br><br>
+
+        <label for="insurance_id">New Insurance ID:</label><br>
+        <input type="number" id="insurance_id" name="insurance_id"><br><br>
+
+        <button type="submit">Update Record</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

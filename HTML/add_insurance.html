@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Insurance</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Add Insurance</h2>
+
+    <form action="#" method="post">
+        <label for="insurance_id">Insurance ID:</label><br>
+        <input type="number" id="insurance_id" name="insurance_id" required><br><br>
+
+        <label for="provider_name">Provider Name:</label><br>
+        <input type="text" id="provider_name" name="provider_name"><br><br>
+
+        <label for="policy_number">Policy Number:</label><br>
+        <input type="text" id="policy_number" name="policy_number"><br><br>
+
+        <label for="coverage_type">Coverage Type:</label><br>
+        <select id="coverage_type" name="coverage_type">
+            <option value="">Select Coverage Type</option>
+            <option value="Private">Private</option>
+            <option value="Medicaid">Medicaid</option>
+            <option value="Medicare">Medicare</option>
+            <option value="Workers Compensation">Workers Compensation</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <button type="submit">Add Insurance</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

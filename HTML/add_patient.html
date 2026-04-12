@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Patient</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Register New Patient</h2>
+    <p>Enter patient information below.</p>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Patient Information</legend>
+
+            <label for="patient_id">Patient ID:</label><br>
+            <input type="number" id="patient_id" name="patient_id" required><br><br>
+
+            <label for="name">Patient Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="date_of_birth">Date of Birth:</label><br>
+            <input type="date" id="date_of_birth" name="date_of_birth"><br><br>
+
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address"><br><br>
+
+            <label for="phone">Phone:</label><br>
+            <input type="text" id="phone" name="phone"><br><br>
+
+            <label for="severity">Severity:</label><br>
+            <select id="severity" name="severity">
+                <option value="">Select Severity</option>
+                <option value="Low">Low</option>
+                <option value="Moderate">Moderate</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+            </select><br><br>
+
+            <label for="reason_for_visit">Reason for Visit:</label><br>
+            <textarea id="reason_for_visit" name="reason_for_visit" rows="4" cols="40"></textarea><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Assignments</legend>
+
+            <label for="doctor_id">Doctor ID:</label><br>
+            <input type="number" id="doctor_id" name="doctor_id" required><br><br>
+
+            <label for="nurse_id">Nurse ID:</label><br>
+            <input type="number" id="nurse_id" name="nurse_id" required><br><br>
+
+            <label for="receptionist_id">Receptionist ID:</label><br>
+            <input type="number" id="receptionist_id" name="receptionist_id" required><br><br>
+
+            <label for="room_number">Room Number:</label><br>
+            <input type="number" id="room_number" name="room_number" required><br><br>
+
+            <label for="insurance_id">Insurance ID (optional):</label><br>
+            <input type="number" id="insurance_id" name="insurance_id"><br><br>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

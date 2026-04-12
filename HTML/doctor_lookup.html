@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Lookup</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Doctor Lookup</h2>
+    <p>Search for a doctor and later display their assigned patients.</p>
+
+    <form action="#" method="get">
+        <label for="doctor_id">Doctor ID:</label><br>
+        <input type="number" id="doctor_id" name="doctor_id"><br><br>
+
+        <label for="name">Doctor Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <button type="submit">Search Doctor</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <h3>Results Placeholder</h3>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Doctor ID</th>
+            <th>Name</th>
+            <th>Specialty</th>
+            <th>Phone</th>
+            <th>Assigned Patient Count</th>
+        </tr>
+        <tr>
+            <td>201</td>
+            <td>Sample Doctor</td>
+            <td>Cardiology</td>
+            <td>555-123-4567</td>
+            <td>4</td>
+        </tr>
+    </table>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

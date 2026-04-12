@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Patients</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Search Patients</h2>
+    <p>Enter one or more search criteria below.</p>
+
+    <form action="patient_results.html" method="get">
+        <label for="patient_id">Patient ID:</label><br>
+        <input type="number" id="patient_id" name="patient_id"><br><br>
+
+        <label for="name">Patient Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="severity">Severity:</label><br>
+        <select id="severity" name="severity">
+            <option value="">Any Severity</option>
+            <option value="Low">Low</option>
+            <option value="Moderate">Moderate</option>
+            <option value="High">High</option>
+            <option value="Critical">Critical</option>
+        </select><br><br>
+
+        <label for="doctor_id">Doctor ID:</label><br>
+        <input type="number" id="doctor_id" name="doctor_id"><br><br>
+
+        <label for="nurse_id">Nurse ID:</label><br>
+        <input type="number" id="nurse_id" name="nurse_id"><br><br>
+
+        <label for="room_number">Room Number:</label><br>
+        <input type="number" id="room_number" name="room_number"><br><br>
+
+        <label for="receptionist_id">Receptionist ID:</label><br>
+        <input type="number" id="receptionist_id" name="receptionist_id"><br><br>
+
+        <button type="submit">Search</button>
+        <button type="reset">Clear Filters</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>

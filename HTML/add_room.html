@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Room</title>
+</head>
+<body>
+    <h1>Hospital Database System</h1>
+    <h2>Add Room</h2>
+
+    <form action="#" method="post">
+        <label for="room_number">Room Number:</label><br>
+        <input type="number" id="room_number" name="room_number" required><br><br>
+
+        <label for="room_type">Room Type:</label><br>
+        <input type="text" id="room_type" name="room_type" required><br><br>
+
+        <label for="capacity">Capacity:</label><br>
+        <input type="number" id="capacity" name="capacity" required><br><br>
+
+        <label for="availability_status">Availability Status:</label><br>
+        <select id="availability_status" name="availability_status" required>
+            <option value="">Select Status</option>
+            <option value="1">Available</option>
+            <option value="0">Unavailable</option>
+        </select><br><br>
+
+        <button type="submit">Add Room</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
