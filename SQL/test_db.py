@@ -1,5 +1,12 @@
 import sqlite3
 import csv
+import os
+
+if os.path.exists("hospital_db.db"):
+    os.remove("hospital_db.db")
+    print("\nold database file removed.")
+else:
+    print("\nDatabase file does not exist.")
 
 conn = sqlite3.connect("hospital_db.db")
 cursor = conn.cursor()
@@ -10,6 +17,7 @@ print("Tables created!")
 
 tables = ["Doctor", "Nurse", "Receptionist", "Room", "Insurance", "Patient"]
 for table in tables:
+    cursor.execute(f"DELETE FROM {table}")
     with open(f"{table}.csv", "r") as f:
         reader = csv.DictReader(f)
         for row in reader:
